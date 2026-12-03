@@ -209,14 +209,14 @@ const MyComponent = ({data, search, cat}) => {
                     <Col md={9}>
                         <div className="filter">
                             <ul>
-                                <Link href={'javascript:void(0)'}>
+                                <Link legacyBehavior href={'javascript:void(0)'}>
                                     <a  onClick={e => handleCat(e)} getCat={''} className={`${selectCat ? '' : 'active'}`}> <span>ALL</span></a>
                                 </Link>
                                 {
                                     cat && cat.length > 0 &&
                                     cat.map((e) => {
                                         return (
-                                            <Link href={`javascript:void(0)`}
+                                            <Link legacyBehavior href={`javascript:void(0)`}
 
                                                 >
                                                 <a onClick={e => handleCat(e)} getCat={e?.value}                         className={`${selectCat === e?.value ? 'active' : ''}`}><span>{e?.label}</span></a>

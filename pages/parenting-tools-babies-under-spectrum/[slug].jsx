@@ -250,11 +250,11 @@ const MyComponent = (props) => {
                                 <p>Table of Content:</p>
 
                                 <ul className={'scroll-list'}>
-                                    <li ><Link smooth={true} offset={-120} spy={true} onClick={()=>getInfo(0)} activeClass="active"   duration={250}
+                                    <li ><Link legacyBehavior smooth={true} offset={-120} spy={true} onClick={()=>getInfo(0)} activeClass="active"   duration={250}
                                                to={'common'} >{video?.title}</Link></li>
-                                    <li><Link smooth={true} onClick={()=>getInfo(1)} offset={-90} spy={true} activeClass="active" to={'quote'} duration={250} >{stopVivid?.title}</Link></li>
-                                    <li><Link smooth={true} onClick={()=>getInfo(2)} offset={-50} spy={true}  activeClass="active" to={'what'} duration={250} >{checklist?.title}</Link></li>
-                                    <li><Link smooth={true} onClick={()=>getInfo(3)} offset={-50} spy={true} activeClass="active" to={'faq'} duration={250} >{faq?.title}</Link></li>
+                                    <li><Link legacyBehavior smooth={true} onClick={()=>getInfo(1)} offset={-90} spy={true} activeClass="active" to={'quote'} duration={250} >{stopVivid?.title}</Link></li>
+                                    <li><Link legacyBehavior smooth={true} onClick={()=>getInfo(2)} offset={-50} spy={true}  activeClass="active" to={'what'} duration={250} >{checklist?.title}</Link></li>
+                                    <li><Link legacyBehavior smooth={true} onClick={()=>getInfo(3)} offset={-50} spy={true} activeClass="active" to={'faq'} duration={250} >{faq?.title}</Link></li>
 
                                 </ul>
                             </div>

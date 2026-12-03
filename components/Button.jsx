@@ -58,7 +58,7 @@ const Button = ({
       </svg>
 
       {src ? (
-        <Link href={src || "/"}>
+        <Link legacyBehavior href={src || "/"}>
           {icon ? (
             <svg
               xmlns="http://www.w3.org/2000/svg"

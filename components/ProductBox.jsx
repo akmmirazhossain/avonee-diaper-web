@@ -23,7 +23,7 @@ const MyComponent = ({data}) => {
 
         <StyledComponent className={'product-box'}  onClick={(e) => handleShow(e)}>
 
-            <Link href="javascript:void(0)"><a></a></Link>
+            <Link legacyBehavior href="javascript:void(0)"><a></a></Link>
             <div className="image-wrapper">
                 <Img src={getData?.image ? getData?.image : 'images/products/product1.jpg'}/>
             </div>

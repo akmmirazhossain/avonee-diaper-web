@@ -94,7 +94,7 @@ const MyComponent = (props) => {
                   <p className="text">আমাদের সম্পর্কে আরও জানুন</p>
                   <ul className="social">
                     <li>
-                      <Link href={"https://www.facebook.com/AvoneeBangladesh"}>
+                      <Link legacyBehavior href={"https://www.facebook.com/AvoneeBangladesh"}>
                         <a target={"_blank"}>
                           <svg
                             xmlns="http://www.w3.org/2000/svg"
@@ -249,7 +249,7 @@ const MyComponent = (props) => {
                     </li>
 
                     <li>
-                      <Link href={"https://www.youtube.com/@avoneepants"}>
+                      <Link legacyBehavior href={"https://www.youtube.com/@avoneepants"}>
                         <a target={"_blank"}>
                           <svg
                             xmlns="http://www.w3.org/2000/svg"
@@ -296,17 +296,17 @@ const MyComponent = (props) => {
               <Col md={4}>
                 <div className="footer__top__info">
                   <p className="phone">
-                    <Link href={"tel:+880 1977 416 666"}>
+                    <Link legacyBehavior href={"tel:+880 1977 416 666"}>
                       <a>+880 1977 416 666</a>
                     </Link>
                   </p>
                   <p className="email">
-                    <Link href={"mailto:avoneepantdiaper@gmail.com"}>
+                    <Link legacyBehavior href={"mailto:avoneepantdiaper@gmail.com"}>
                       <a>avoneepantdiaper@gmail.com</a>
                     </Link>
                   </p>
                   <p>
-                    <Link href={"https://goo.gl/maps/3v5AB9Yw5Sh4Ns8J8"}>
+                    <Link legacyBehavior href={"https://goo.gl/maps/3v5AB9Yw5Sh4Ns8J8"}>
                       <a target={"_blank"}>
                         ইউনিমেক্স ইন্ডাস্ট্রিজ লিমিটেড, <br />
                         ভবানীপুর, গাজীপুর সদর, <br />
@@ -321,27 +321,27 @@ const MyComponent = (props) => {
                   <p>এভোনী প্যান্টস</p>
                   <ul>
                     <li>
-                      <Link href={"/about"}>
+                      <Link legacyBehavior href={"/about"}>
                         <a>আমরা </a>
                       </Link>
                     </li>
                     <li>
-                      <Link href={"/products"}>
+                      <Link legacyBehavior href={"/products"}>
                         <a>আমাদের পণ্য</a>
                       </Link>
                     </li>
                     <li show={show} onClick={handleShow}>
-                      <Link href={"javascript:void(0)"}>
+                      <Link legacyBehavior href={"javascript:void(0)"}>
                         <a>ডায়াপার সাইজ গাইড</a>
                       </Link>
                     </li>
                     <li show={show} onClick={handleShow_s}>
-                      <Link href={"javascript:void(0)"}>
+                      <Link legacyBehavior href={"javascript:void(0)"}>
                         <a>ডায়াপার সাইজ ক্যালকুলেটর</a>
                       </Link>
                     </li>
                     <li>
-                      <Link href={"/contact"}>
+                      <Link legacyBehavior href={"/contact"}>
                         <a>যোগাযোগ </a>
                       </Link>
                     </li>
@@ -353,33 +353,33 @@ const MyComponent = (props) => {
                   <p>প্রেগ্নেন্সি টুলস্‌</p>
                   <ul>
                     <li>
-                      <Link href={"/pregnency-tools-child-birth"}>
+                      <Link legacyBehavior href={"/pregnency-tools-child-birth"}>
                         <a>প্রসব শিক্ষা বিষয়ক ক্লাস</a>
                       </Link>
                     </li>
                     <li show={showCal} onClick={handleShowCal}>
-                      <Link href={"javascript:void(0)"}>
+                      <Link legacyBehavior href={"javascript:void(0)"}>
                         <a>প্রসবের তারিখ গণনা</a>
                       </Link>
                     </li>
                     <li>
-                      <Link href={"/pregnancy-tools-calendar"}>
+                      <Link legacyBehavior href={"/pregnancy-tools-calendar"}>
                         <a>গর্ভাবস্থার ক্যালেন্ডার </a>
                       </Link>
                     </li>
-                    {/*<li><Link href={'/pregnency-tools-hospital-checklist'}><a>Hospital Bag Checklist</a></Link></li>*/}
+                    {/*<li><Link legacyBehavior href={'/pregnency-tools-hospital-checklist'}><a>Hospital Bag Checklist</a></Link></li>*/}
                     <li show={show_w} onClick={handleShowWGT}>
-                      <Link href={"javascript:void(0)"}>
+                      <Link legacyBehavior href={"javascript:void(0)"}>
                         <a>গর্ভাবস্থা ওজন বৃদ্ধি ক্যালকুলেটর</a>
                       </Link>
                     </li>
                     <li>
-                      <Link href={"/guides-and-printable"}>
+                      <Link legacyBehavior href={"/guides-and-printable"}>
                         <a>গাইড ও পিডিএফ</a>
                       </Link>
                     </li>
                     <li>
-                      <Link href={"/pregnancy-tools-high-risk"}>
+                      <Link legacyBehavior href={"/pregnancy-tools-high-risk"}>
                         <a>উচ্চ ঝুঁকিসম্পন্ন গর্ভাবস্থা</a>
                       </Link>
                     </li>
@@ -391,22 +391,22 @@ const MyComponent = (props) => {
                   <p>প্যারেন্টিং টুলস </p>
                   <ul>
                     <li>
-                      <Link href={"/parenting-tools-baby"}>
+                      <Link legacyBehavior href={"/parenting-tools-baby"}>
                         <a>শিশুর বয়স অনুযায়ী ডেভেলপমেন্ট</a>
                       </Link>
                     </li>
                     <li show={showbaby} onClick={handleShowbaby}>
-                      <Link href={"javascript:void(0)"}>
+                      <Link legacyBehavior href={"javascript:void(0)"}>
                         <a>শিশুর গ্রোথ ক্যালকুলেটর</a>
                       </Link>
                     </li>
                     <li>
-                      <Link href={"/parenting-tools-sleep-traning"}>
+                      <Link legacyBehavior href={"/parenting-tools-sleep-traning"}>
                         <a>শিশুর ঘুম নিয়মিতকরন</a>
                       </Link>
                     </li>
                     <li>
-                      <Link href={"/parenting-tools-babies-under-spectrum"}>
+                      <Link legacyBehavior href={"/parenting-tools-babies-under-spectrum"}>
                         <a>স্পেকট্রামের অন্তর্ভুক্ত শিশুদের যত্ন</a>
                       </Link>
                     </li>
@@ -433,7 +433,7 @@ const MyComponent = (props) => {
                 </p>
 
                 <p>
-                  <Link href={"https://dcastalia.com"}>
+                  <Link legacyBehavior href={"https://dcastalia.com"}>
                     <a target={"_blank"}>Design & Developed by Dcastalia</a>
                   </Link>
                 </p>

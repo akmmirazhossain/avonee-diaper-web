@@ -19,7 +19,7 @@ const Post = ({getPost}) => {
                     <ul>
                         {getPost?.posts?.slice(0, 10).map(data => (
                             <li className={'this-is'} key={data?.id}>
-                                <Link href={`posts/${data?.id}`}><a/></Link>
+                                <Link legacyBehavior href={`posts/${data?.id}`}><a/></Link>
                                 <h4>{data?.title}</h4>
                                 <p>{data?.body}</p>
                             </li>

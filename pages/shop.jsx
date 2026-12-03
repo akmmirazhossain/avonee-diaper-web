@@ -336,7 +336,7 @@ const MyComponent = (props) => {
             />
             {fakeLoader && <Loader/>}
             <div className="click-trick">
-                <Link scroll={false}
+                <Link legacyBehavior scroll={false}
                       href={`/shop?${selectDivision !='' ? 'division='+selectDivision+'&':''}${selectDistrict !='' ? 'city='+selectDistrict+'&':''}${selectThana !='' ? 'area='+selectThana : ''}`}><a>click</a></Link>
             </div>
 
@@ -401,7 +401,7 @@ const MyComponent = (props) => {
                                       <Col md={4}>
                                           <div className="single  single_item">
                                               <div className="link">
-                                                  <Link href={e?.meta?.shop_shop_map ? e?.meta?.shop_shop_map : 'https://map.goggle.com'}><a target={'_blank'}>
+                                                  <Link legacyBehavior href={e?.meta?.shop_shop_map ? e?.meta?.shop_shop_map : 'https://map.goggle.com'}><a target={'_blank'}>
                                                       Google Map
                                                       <span>
                                             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
@@ -423,14 +423,14 @@ const MyComponent = (props) => {
                                               </div>
                                               <div className="content">
                                                   <h4>{e?.post_title ? e?.post_title : ''}</h4>
-                                                  <p><Link href={e?.meta?.shop_shop_map ? e?.meta?.shop_shop_map : 'https://map.goggle.com'}><a target={'_blank'}>{e?.meta?.shop_shop_address ? e?.meta?.shop_shop_address : 'Tarek Tower Mugda Hospital Mugdapara'}</a></Link></p>
+                                                  <p><Link legacyBehavior href={e?.meta?.shop_shop_map ? e?.meta?.shop_shop_map : 'https://map.goggle.com'}><a target={'_blank'}>{e?.meta?.shop_shop_address ? e?.meta?.shop_shop_address : 'Tarek Tower Mugda Hospital Mugdapara'}</a></Link></p>
 
                                                   <p>
                                                       {
                                                           e?.meta?.shop_shop_phone?.[0]?.split(',')?.[0] ?
-                                                          <Link href={`tel:${e?.meta?.shop_shop_phone?.[0].split(',')?.[0]}`}><a>{`${e?.meta?.shop_shop_phone?.[0]?.split(',')?.[0]}`}</a></Link>
+                                                          <Link legacyBehavior href={`tel:${e?.meta?.shop_shop_phone?.[0].split(',')?.[0]}`}><a>{`${e?.meta?.shop_shop_phone?.[0]?.split(',')?.[0]}`}</a></Link>
                                                           :
-                                                              <Link href={`tel:${e?.meta?.shop_shop_phone?.[0]?.split(',')?.[0]}`}><a>{`${e?.meta?.shop_shop_phone?.[0]?.split(',')?.[0]}`}</a></Link>
+                                                              <Link legacyBehavior href={`tel:${e?.meta?.shop_shop_phone?.[0]?.split(',')?.[0]}`}><a>{`${e?.meta?.shop_shop_phone?.[0]?.split(',')?.[0]}`}</a></Link>
 
                                                       }
                                                       {
@@ -438,7 +438,7 @@ const MyComponent = (props) => {
                                                       }
                                                       {
                                                           e?.meta?.shop_shop_phone?.[0]?.split(',')?.[1] ?
-                                                              <Link href={`tel:${e?.meta?.shop_shop_phone?.[0]?.split(',')?.[1]}`}><a>{`${e?.meta?.shop_shop_phone?.[0]?.split(',')?.[1]}`}</a></Link>
+                                                              <Link legacyBehavior href={`tel:${e?.meta?.shop_shop_phone?.[0]?.split(',')?.[1]}`}><a>{`${e?.meta?.shop_shop_phone?.[0]?.split(',')?.[1]}`}</a></Link>
                                                               :
 ''
 

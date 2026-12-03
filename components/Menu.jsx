@@ -347,7 +347,7 @@ const MyComponent = (props) => {
                     <Row>
                         <Col md={2}>
                             <div className="desktop-menu-logo">
-                                <Link href="/"><a >
+                                <Link legacyBehavior href="/"><a >
                                     <img src="/images/static/logo.svg" alt=""/>
 
                                 </a></Link>
@@ -355,39 +355,39 @@ const MyComponent = (props) => {
                         </Col>
                         <Col className={'desktop-menu__wrp'} md={{span:10}}>
                             <ul className={'main-wrp'}>
-                                <li><Link href={'/'}><a>হোম
+                                <li><Link legacyBehavior href={'/'}><a>হোম
                                     <svg xmlns="http://www.w3.org/2000/svg" width="29.018" height="30" viewBox="0 0 29.018 30">
                                         <path id="Path_8285" data-name="Path 8285" d="M11.219,29.416c4.554.946,10.109,1.1,13.687-2.324,4.912-4.7,4.957-13.135,2.571-19.047-1.011-2.5-3.1-5.656-6.233-4.407C17.688,5.055,8.114-7.986,1.766,8.169A28.152,28.152,0,0,0,.505,12.184,15.049,15.049,0,0,0,1.6,22.983a12.9,12.9,0,0,0,6.527,5.5,17.745,17.745,0,0,0,3.092.936" transform="translate(0.001 0)" fill="#18aeae" opacity="0.5"/>
                                     </svg>
 
                                 </a></Link></li>
-                                <li><Link href={'/about'}><a>আমরা
+                                <li><Link legacyBehavior href={'/about'}><a>আমরা
                                     <svg xmlns="http://www.w3.org/2000/svg" width="29.018" height="30" viewBox="0 0 29.018 30">
                                         <path id="Path_8285" data-name="Path 8285" d="M11.219,29.416c4.554.946,10.109,1.1,13.687-2.324,4.912-4.7,4.957-13.135,2.571-19.047-1.011-2.5-3.1-5.656-6.233-4.407C17.688,5.055,8.114-7.986,1.766,8.169A28.152,28.152,0,0,0,.505,12.184,15.049,15.049,0,0,0,1.6,22.983a12.9,12.9,0,0,0,6.527,5.5,17.745,17.745,0,0,0,3.092.936" transform="translate(0.001 0)" fill="#18aeae" opacity="0.5"/>
                                     </svg>
 
                                 </a></Link></li>
-                                <li className={'has-child'}><Link href={'javascript:void(0)'}><a>আমাদের পণ্য
+                                <li className={'has-child'}><Link legacyBehavior href={'javascript:void(0)'}><a>আমাদের পণ্য
                                     <svg xmlns="http://www.w3.org/2000/svg" width="29.018" height="30" viewBox="0 0 29.018 30">
                                         <path id="Path_8285" data-name="Path 8285" d="M11.219,29.416c4.554.946,10.109,1.1,13.687-2.324,4.912-4.7,4.957-13.135,2.571-19.047-1.011-2.5-3.1-5.656-6.233-4.407C17.688,5.055,8.114-7.986,1.766,8.169A28.152,28.152,0,0,0,.505,12.184,15.049,15.049,0,0,0,1.6,22.983a12.9,12.9,0,0,0,6.527,5.5,17.745,17.745,0,0,0,3.092.936" transform="translate(0.001 0)" fill="#18aeae" opacity="0.5"/>
                                     </svg>
 
                                 </a></Link>
                                     <ul className="submenu">
-                                        <li><Link href={'/products'}><a >সকল পণ্য</a></Link></li>
-                                        <li show={show} onClick={handleShow} ><Link href={'javascript:void(0)'}><a>ডায়াপার সাইজ গাইড</a></Link></li>
-                                        <li show={show_s} onClick={handleShow_s}><Link href={'javascript:void(0)'}><a>ডায়াপার সাইজ ক্যল্কুলেটর</a></Link></li>
+                                        <li><Link legacyBehavior href={'/products'}><a >সকল পণ্য</a></Link></li>
+                                        <li show={show} onClick={handleShow} ><Link legacyBehavior href={'javascript:void(0)'}><a>ডায়াপার সাইজ গাইড</a></Link></li>
+                                        <li show={show_s} onClick={handleShow_s}><Link legacyBehavior href={'javascript:void(0)'}><a>ডায়াপার সাইজ ক্যল্কুলেটর</a></Link></li>
                                     </ul>
                                 </li>
-                                {/*<li className={'has-child'}><Link href={'javascript:void(0)'}><a>গর্ভাবস্থা বিষয়ক*/}
+                                {/*<li className={'has-child'}><Link legacyBehavior href={'javascript:void(0)'}><a>গর্ভাবস্থা বিষয়ক*/}
                                 {/*    <svg xmlns="http://www.w3.org/2000/svg" width="29.018" height="30" viewBox="0 0 29.018 30">*/}
                                 {/*        <path id="Path_8285" data-name="Path 8285" d="M11.219,29.416c4.554.946,10.109,1.1,13.687-2.324,4.912-4.7,4.957-13.135,2.571-19.047-1.011-2.5-3.1-5.656-6.233-4.407C17.688,5.055,8.114-7.986,1.766,8.169A28.152,28.152,0,0,0,.505,12.184,15.049,15.049,0,0,0,1.6,22.983a12.9,12.9,0,0,0,6.527,5.5,17.745,17.745,0,0,0,3.092.936" transform="translate(0.001 0)" fill="#18aeae" opacity="0.5"/>*/}
                                 {/*    </svg>*/}
 
                                 {/*</a></Link>*/}
                                 {/*    <ul className="submenu">*/}
-                                {/*        <li><Link href={'/pregnency'}><a>গর্ভাবস্থার যত্নে</a></Link></li>*/}
-                                {/*        <li className={'has-child'}><Link href={'/'}><a>প্রেগ্নেন্সি টুলস্‌*/}
+                                {/*        <li><Link legacyBehavior href={'/pregnency'}><a>গর্ভাবস্থার যত্নে</a></Link></li>*/}
+                                {/*        <li className={'has-child'}><Link legacyBehavior href={'/'}><a>প্রেগ্নেন্সি টুলস্‌*/}
                                 {/*            <svg xmlns="http://www.w3.org/2000/svg" width="7.828" height="12.828" viewBox="0 0 7.828 12.828">*/}
                                 {/*                <g id="Group_16892" data-name="Group 16892" transform="translate(-39.086 -355.086)">*/}
                                 {/*                    <line id="Line_3874" data-name="Line 3874" x2="5" y2="5" transform="translate(40.5 356.5)" fill="none" stroke="#32355d" stroke-linecap="round" stroke-width="2"/>*/}
@@ -400,29 +400,29 @@ const MyComponent = (props) => {
                                 {/*        </a></Link>*/}
 
                                 {/*            <ul className="submenu">*/}
-                                {/*                /!*<li><Link href={'/pregnency-tools-hospital-checklist'}><a>Hospital Bag Checklist</a></Link></li>*!/*/}
-                                {/*                <li  ><Link href={'/pregnancy-tools-calendar'}><a>গর্ভাবস্থার ক্যালেন্ডার</a></Link></li>*/}
-                                {/*                <li show={show_w} onClick={handleShowWGT}><Link href={'javascript:void(0)'}><a>গর্ভাবস্থা ওজন বৃদ্ধি ক্যালকুলেটর </a></Link></li>*/}
-                                {/*                <li show={showCal} onClick={handleShowCal} ><Link href={'javascript:void(0)'}><a >প্রসবের তারিখ গণনা </a></Link></li>*/}
-                                {/*                <li><Link href={'/pregnency-tools-child-birth'}><a >প্রসব শিক্ষা বিষয়ক ক্লাস </a></Link></li>*/}
-                                {/*                <li><Link href={'/pregnancy-tools-high-risk'}><a> উচ্চ ঝুঁকিসম্পন্ন গর্ভাবস্থা</a></Link></li>*/}
-                                {/*                <li><Link href={'/guides-and-printable'}><a>গাইড ও পিডিএফ</a></Link></li>*/}
+                                {/*                /!*<li><Link legacyBehavior href={'/pregnency-tools-hospital-checklist'}><a>Hospital Bag Checklist</a></Link></li>*!/*/}
+                                {/*                <li  ><Link legacyBehavior href={'/pregnancy-tools-calendar'}><a>গর্ভাবস্থার ক্যালেন্ডার</a></Link></li>*/}
+                                {/*                <li show={show_w} onClick={handleShowWGT}><Link legacyBehavior href={'javascript:void(0)'}><a>গর্ভাবস্থা ওজন বৃদ্ধি ক্যালকুলেটর </a></Link></li>*/}
+                                {/*                <li show={showCal} onClick={handleShowCal} ><Link legacyBehavior href={'javascript:void(0)'}><a >প্রসবের তারিখ গণনা </a></Link></li>*/}
+                                {/*                <li><Link legacyBehavior href={'/pregnency-tools-child-birth'}><a >প্রসব শিক্ষা বিষয়ক ক্লাস </a></Link></li>*/}
+                                {/*                <li><Link legacyBehavior href={'/pregnancy-tools-high-risk'}><a> উচ্চ ঝুঁকিসম্পন্ন গর্ভাবস্থা</a></Link></li>*/}
+                                {/*                <li><Link legacyBehavior href={'/guides-and-printable'}><a>গাইড ও পিডিএফ</a></Link></li>*/}
 
                                 {/*            </ul>*/}
 
                                 {/*        </li>*/}
-                                {/*        <li><Link href={'/pregnency/list'}><a href="">আর্টিকেল</a></Link></li>*/}
+                                {/*        <li><Link legacyBehavior href={'/pregnency/list'}><a href="">আর্টিকেল</a></Link></li>*/}
                                 {/*    </ul>*/}
                                 {/*</li>*/}
-                                {/*<li className={'has-child'}><Link href={'/'}><a>শিশুর বেড়ে উঠা*/}
+                                {/*<li className={'has-child'}><Link legacyBehavior href={'/'}><a>শিশুর বেড়ে উঠা*/}
                                 {/*    <svg xmlns="http://www.w3.org/2000/svg" width="29.018" height="30" viewBox="0 0 29.018 30">*/}
                                 {/*        <path id="Path_8285" data-name="Path 8285" d="M11.219,29.416c4.554.946,10.109,1.1,13.687-2.324,4.912-4.7,4.957-13.135,2.571-19.047-1.011-2.5-3.1-5.656-6.233-4.407C17.688,5.055,8.114-7.986,1.766,8.169A28.152,28.152,0,0,0,.505,12.184,15.049,15.049,0,0,0,1.6,22.983a12.9,12.9,0,0,0,6.527,5.5,17.745,17.745,0,0,0,3.092.936" transform="translate(0.001 0)" fill="#18aeae" opacity="0.5"/>*/}
                                 {/*    </svg>*/}
 
                                 {/*</a></Link>*/}
                                 {/*    <ul className="submenu">*/}
-                                {/*        <li><Link href={'/parenting'}><a href="">প্যারেন্টিং যাত্রায়</a></Link></li>*/}
-                                {/*        <li className={'has-child'}><Link href={'javscript:void(0)'}><a>প্যারেন্টিং টুলস*/}
+                                {/*        <li><Link legacyBehavior href={'/parenting'}><a href="">প্যারেন্টিং যাত্রায়</a></Link></li>*/}
+                                {/*        <li className={'has-child'}><Link legacyBehavior href={'javscript:void(0)'}><a>প্যারেন্টিং টুলস*/}
                                 {/*            <svg xmlns="http://www.w3.org/2000/svg" width="7.828" height="12.828" viewBox="0 0 7.828 12.828">*/}
                                 {/*                <g id="Group_16892" data-name="Group 16892" transform="translate(-39.086 -355.086)">*/}
                                 {/*                    <line id="Line_3874" data-name="Line 3874" x2="5" y2="5" transform="translate(40.5 356.5)" fill="none" stroke="#32355d" stroke-linecap="round" stroke-width="2"/>*/}
@@ -435,18 +435,18 @@ const MyComponent = (props) => {
                                 {/*        </a></Link>*/}
 
                                 {/*            <ul className="submenu">*/}
-                                {/*                <li><Link href={'/parenting-tools-baby'}><a >শিশুর বয়স অনুযায়ী ডেভেলপমেন্ট </a></Link></li>*/}
-                                {/*                <li show={showbaby} onClick={handleShowbaby} ><Link href={'javascript:void(0)'}><a>শিশুর গ্রোথ ক্যালকুলেটর</a></Link></li>*/}
-                                {/*                <li><Link href={'/parenting-tools-sleep-traning'}><a >শিশুর ঘুম নিয়মিতকরন</a></Link></li>*/}
-                                {/*                <li><Link href={'/parenting-tools-babies-under-spectrum'}><a>স্পেকট্রামের অন্তর্ভুক্ত শিশুদের যত্ন</a></Link></li>*/}
+                                {/*                <li><Link legacyBehavior href={'/parenting-tools-baby'}><a >শিশুর বয়স অনুযায়ী ডেভেলপমেন্ট </a></Link></li>*/}
+                                {/*                <li show={showbaby} onClick={handleShowbaby} ><Link legacyBehavior href={'javascript:void(0)'}><a>শিশুর গ্রোথ ক্যালকুলেটর</a></Link></li>*/}
+                                {/*                <li><Link legacyBehavior href={'/parenting-tools-sleep-traning'}><a >শিশুর ঘুম নিয়মিতকরন</a></Link></li>*/}
+                                {/*                <li><Link legacyBehavior href={'/parenting-tools-babies-under-spectrum'}><a>স্পেকট্রামের অন্তর্ভুক্ত শিশুদের যত্ন</a></Link></li>*/}
 
                                 {/*            </ul>*/}
 
                                 {/*        </li>*/}
-                                {/*        <li><Link href={'/parenting/list'}><a href="">আর্টিকেল</a></Link></li>*/}
+                                {/*        <li><Link legacyBehavior href={'/parenting/list'}><a href="">আর্টিকেল</a></Link></li>*/}
                                 {/*    </ul>*/}
                                 {/*</li>*/}
-                                <li><Link href={'/contact'}><a>যোগাযোগ
+                                <li><Link legacyBehavior href={'/contact'}><a>যোগাযোগ
                                     <svg xmlns="http://www.w3.org/2000/svg" width="29.018" height="30" viewBox="0 0 29.018 30">
                                         <path id="Path_8285" data-name="Path 8285" d="M11.219,29.416c4.554.946,10.109,1.1,13.687-2.324,4.912-4.7,4.957-13.135,2.571-19.047-1.011-2.5-3.1-5.656-6.233-4.407C17.688,5.055,8.114-7.986,1.766,8.169A28.152,28.152,0,0,0,.505,12.184,15.049,15.049,0,0,0,1.6,22.983a12.9,12.9,0,0,0,6.527,5.5,17.745,17.745,0,0,0,3.092.936" transform="translate(0.001 0)" fill="#18aeae" opacity="0.5"/>
                                     </svg>
@@ -454,7 +454,7 @@ const MyComponent = (props) => {
                                 </a></Link></li>
 
 
-                                <li><Link href={'/shop'}><a>
+                                <li><Link legacyBehavior href={'/shop'}><a>
                                     <span>শপ দেখুন</span>
                                     <svg xmlns="http://www.w3.org/2000/svg" width="29.018" height="30" viewBox="0 0 29.018 30">
                                         <path id="Path_8285" data-name="Path 8285" d="M11.219,29.416c4.554.946,10.109,1.1,13.687-2.324,4.912-4.7,4.957-13.135,2.571-19.047-1.011-2.5-3.1-5.656-6.233-4.407C17.688,5.055,8.114-7.986,1.766,8.169A28.152,28.152,0,0,0,.505,12.184,15.049,15.049,0,0,0,1.6,22.983a12.9,12.9,0,0,0,6.527,5.5,17.745,17.745,0,0,0,3.092.936" transform="translate(0.001 0)" fill="#18aeae" opacity="0.5"/>
@@ -475,7 +475,7 @@ const MyComponent = (props) => {
                         <Col className="logo forNormal">
 
                             <div className="logo-wrp">
-                                <Link href={"/"}>
+                                <Link legacyBehavior href={"/"}>
                                     <a>
                                         <img src="/images/static/logo.svg" alt=""/>
 
@@ -521,19 +521,19 @@ const MyComponent = (props) => {
 
 
                                 <div className="shop-now">
-                                    <Link  href="/shop">
+                                    <Link legacyBehavior  href="/shop">
                                         <a>শপ দেখুন</a>
                                     </Link>
                                 </div>
 
                                 <Accordion defaultActiveKey="">
                                     <li className={'main_child'}>
-                                        <Link href={"/"}>
+                                        <Link legacyBehavior href={"/"}>
                                             <a>হোম </a>
                                         </Link>
                                     </li>
                                     <li className={'main_child'}>
-                                        <Link href={"/about"}>
+                                        <Link legacyBehavior href={"/about"}>
                                             <a>আমরা
                                             </a>
                                         </Link>
@@ -541,7 +541,7 @@ const MyComponent = (props) => {
 
 
                                     <li onClick={(event) => handleSubmenuClick(1,event)} className={`main_child ${showSubmenu === 1 ? 'submenu-open-mb': ''}`}>
-                                        <Link href={"javascript:void(0)"}>
+                                        <Link legacyBehavior href={"javascript:void(0)"}>
                                             <a>আমাদের পণ্য<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
                                                 <circle id="Ellipse_638" data-name="Ellipse 638" cx="10" cy="10" r="10" fill="#18aeae"/>
                                                 <path id="Polygon_2" data-name="Polygon 2" d="M2.5,0,5,4H0Z" transform="translate(12.5 7.5) rotate(90)" fill="#fff"/>
@@ -555,15 +555,15 @@ const MyComponent = (props) => {
                                                 </svg>   আমাদের পণ্য
                                             </div>
                                             <li className={''}>
-                                                <Link href={'/products'}><a>সকল পণ্য </a></Link>
+                                                <Link legacyBehavior href={'/products'}><a>সকল পণ্য </a></Link>
 
                                             </li>
                                             <li className={``}>
-                                                <Link href={'/'}><a>ডায়াপার সাইজ গাইড </a></Link>
+                                                <Link legacyBehavior href={'/'}><a>ডায়াপার সাইজ গাইড </a></Link>
 
                                             </li>
                                             <li className={``}>
-                                                <Link href={'/'}><a>ডায়াপার সাইজ ক্যল্কুলেটর</a></Link>
+                                                <Link legacyBehavior href={'/'}><a>ডায়াপার সাইজ ক্যল্কুলেটর</a></Link>
 
                                             </li>
 
@@ -571,7 +571,7 @@ const MyComponent = (props) => {
                                     </li>
 
                                     <li onClick={(event) => handleSubmenuClick(2,event)} className={`main_child ${showSubmenu === 2 ? 'submenu-open-mb': ''}`}>
-                                        <Link href={"javascript:void(0)"}>
+                                        <Link legacyBehavior href={"javascript:void(0)"}>
                                             <a>গর্ভাবস্থা বিষয়ক<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
                                                 <circle id="Ellipse_638" data-name="Ellipse 638" cx="10" cy="10" r="10" fill="#18aeae"/>
                                                 <path id="Polygon_2" data-name="Polygon 2" d="M2.5,0,5,4H0Z" transform="translate(12.5 7.5) rotate(90)" fill="#fff"/>
@@ -585,11 +585,11 @@ const MyComponent = (props) => {
                                                 </svg>গর্ভাবস্থা বিষয়ক
                                             </div>
                                             <li className={''}>
-                                                <Link href={'/pregnency'}><a>গর্ভাবস্থার যত্নে</a></Link>
+                                                <Link legacyBehavior href={'/pregnency'}><a>গর্ভাবস্থার যত্নে</a></Link>
 
                                             </li>
                                             <li onClick={(event) => handleSubmenuSubClick(1,event)} className={`main-child-sub ${showSubmenuSub == 1 ? 'submenu-open-next' : null}`}>
-                                                <Link href={'javascript:void(0)'}><a>প্রেগ্নেন্সি টুলস্‌  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+                                                <Link legacyBehavior href={'javascript:void(0)'}><a>প্রেগ্নেন্সি টুলস্‌  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
                                                     <circle id="Ellipse_638" data-name="Ellipse 638" cx="10" cy="10" r="10" fill="#18aeae"/>
                                                     <path id="Polygon_2" data-name="Polygon 2" d="M2.5,0,5,4H0Z" transform="translate(12.5 7.5) rotate(90)" fill="#fff"/>
                                                 </svg></a></Link>
@@ -601,19 +601,19 @@ const MyComponent = (props) => {
                                                             <path id="Polygon_2" data-name="Polygon 2" d="M2.5,0,5,4H0Z" transform="translate(7.5 12.5) rotate(-90)" fill="#fff"/>
                                                         </svg>  প্রেগ্নেন্সি টুলস্‌
                                                     </div>
-                                                    <li  ><Link href={'/pregnancy-tools-calendar'}><a>গর্ভাবস্থার ক্যালেন্ডার</a></Link></li>
-                                                    <li show={show_w} onClick={handleShowWGT}><Link href={'javascript:void(0)'}><a>গর্ভাবস্থা ওজন বৃদ্ধি ক্যালকুলেটর</a></Link></li>
-                                                    <li show={showCal} onClick={handleShowCal} ><Link href={'javascript:void(0)'}><a >প্রসবের তারিখ গণনা </a></Link></li>
-                                                    <li><Link href={'/pregnency-tools-child-birth'}><a>প্রসব শিক্ষা বিষয়ক ক্লাস</a></Link></li>
-                                                    <li><Link href={'/pregnancy-tools-high-risk'}><a>উচ্চ ঝুঁকিসম্পন্ন গর্ভাবস্থা</a></Link></li>
-                                                    <li><Link href={'/guides-and-printable'}><a >গাইড ও পিডিএফ</a></Link></li>
+                                                    <li  ><Link legacyBehavior href={'/pregnancy-tools-calendar'}><a>গর্ভাবস্থার ক্যালেন্ডার</a></Link></li>
+                                                    <li show={show_w} onClick={handleShowWGT}><Link legacyBehavior href={'javascript:void(0)'}><a>গর্ভাবস্থা ওজন বৃদ্ধি ক্যালকুলেটর</a></Link></li>
+                                                    <li show={showCal} onClick={handleShowCal} ><Link legacyBehavior href={'javascript:void(0)'}><a >প্রসবের তারিখ গণনা </a></Link></li>
+                                                    <li><Link legacyBehavior href={'/pregnency-tools-child-birth'}><a>প্রসব শিক্ষা বিষয়ক ক্লাস</a></Link></li>
+                                                    <li><Link legacyBehavior href={'/pregnancy-tools-high-risk'}><a>উচ্চ ঝুঁকিসম্পন্ন গর্ভাবস্থা</a></Link></li>
+                                                    <li><Link legacyBehavior href={'/guides-and-printable'}><a >গাইড ও পিডিএফ</a></Link></li>
 
 
                                                 </ul>
                                             </li>
 
                                             <li className={``}>
-                                                <Link href={'/pregnency/list'}><a> আর্টিকেল</a></Link>
+                                                <Link legacyBehavior href={'/pregnency/list'}><a> আর্টিকেল</a></Link>
 
                                             </li>
 
@@ -623,7 +623,7 @@ const MyComponent = (props) => {
 
 
                                     <li onClick={(event) => handleSubmenuClick(3,event)} className={`main_child ${showSubmenu === 3 ? 'submenu-open-mb': ''}`}>
-                                        <Link href={"javascript:void(0)"}>
+                                        <Link legacyBehavior href={"javascript:void(0)"}>
                                             <a>শিশুর বেড়ে উঠা<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
                                                 <circle id="Ellipse_638" data-name="Ellipse 638" cx="10" cy="10" r="10" fill="#18aeae"/>
                                                 <path id="Polygon_2" data-name="Polygon 2" d="M2.5,0,5,4H0Z" transform="translate(12.5 7.5) rotate(90)" fill="#fff"/>
@@ -637,11 +637,11 @@ const MyComponent = (props) => {
                                                 </svg>শিশুর বেড়ে উঠা
                                             </div>
                                             <li className={''}>
-                                                <Link href={'/products'}><a>প্যারেন্টিং যাত্রায়</a></Link>
+                                                <Link legacyBehavior href={'/products'}><a>প্যারেন্টিং যাত্রায়</a></Link>
 
                                             </li>
                                             <li onClick={(event) => handleSubmenuSubClick(2,event)} className={`main-child-sub ${showSubmenuSub == 2 ? 'submenu-open-next' : ''}`}>
-                                                <Link href={'javascript:void(0)'}><a> প্যারেন্টিং টুলস<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+                                                <Link legacyBehavior href={'javascript:void(0)'}><a> প্যারেন্টিং টুলস<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
                                                     <circle id="Ellipse_638" data-name="Ellipse 638" cx="10" cy="10" r="10" fill="#18aeae"/>
                                                     <path id="Polygon_2" data-name="Polygon 2" d="M2.5,0,5,4H0Z" transform="translate(12.5 7.5) rotate(90)" fill="#fff"/>
                                                 </svg>
@@ -651,16 +651,16 @@ const MyComponent = (props) => {
                                                     <div className="main_title">
                                                         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20"><circle id="Ellipse_638" data-name="Ellipse 638" cx="10" cy="10" r="10" fill="#18aeae"></circle><path id="Polygon_2" data-name="Polygon 2" d="M2.5,0,5,4H0Z" transform="translate(7.5 12.5) rotate(-90)" fill="#fff"></path></svg>Parenting Tools
                                                     </div>
-                                                    <li><Link href={'/parenting-tools-baby'}><a >শিশুর বয়স অনুযায়ী ডেভেলপমেন্ট</a></Link></li>
-                                                    <li><Link href={'/'}><a >শিশুর গ্রোথ ক্যালকুলেটর </a></Link></li>
-                                                    <li><Link href={'/parenting-tools-sleep-traning'}><a>শিশুর ঘুম নিয়মিতকরন </a></Link></li>
-                                                    <li><Link href={'/parenting-tools-babies-under-spectrum'}><a>স্পেকট্রামের অন্তর্ভুক্ত শিশুদের</a></Link></li>
+                                                    <li><Link legacyBehavior href={'/parenting-tools-baby'}><a >শিশুর বয়স অনুযায়ী ডেভেলপমেন্ট</a></Link></li>
+                                                    <li><Link legacyBehavior href={'/'}><a >শিশুর গ্রোথ ক্যালকুলেটর </a></Link></li>
+                                                    <li><Link legacyBehavior href={'/parenting-tools-sleep-traning'}><a>শিশুর ঘুম নিয়মিতকরন </a></Link></li>
+                                                    <li><Link legacyBehavior href={'/parenting-tools-babies-under-spectrum'}><a>স্পেকট্রামের অন্তর্ভুক্ত শিশুদের</a></Link></li>
 
                                                 </ul>
                                             </li>
 
                                             <li className={``}>
-                                                <Link href={'/parenting/list'}><a> আর্টিকেল</a></Link>
+                                                <Link legacyBehavior href={'/parenting/list'}><a> আর্টিকেল</a></Link>
 
                                             </li>
 
@@ -670,7 +670,7 @@ const MyComponent = (props) => {
 
 
                                     <li>
-                                        <Link href={"/contact"}>যোগাযোগ </Link>
+                                        <Link legacyBehavior href={"/contact"}>যোগাযোগ </Link>
                                     </li>
 
                                 </Accordion>

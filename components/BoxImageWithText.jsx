@@ -59,12 +59,12 @@ const MyComponent = ({
                     no_modal ?
                         target ?
 
-                        <Link href={link ? link : ''}   ><a target={'_blank'} className={'link'}></a></Link>
+                        <Link legacyBehavior href={link ? link : ''}   ><a target={'_blank'} className={'link'}></a></Link>
                             :
-                        <Link href={link ? link : ''}   ><a className={'link'}></a></Link>
+                        <Link legacyBehavior href={link ? link : ''}   ><a className={'link'}></a></Link>
                         :
 <div onClick={handleShow}>
-    <Link href={'javascript:void(0)'}  ><a  className={'link'}></a></Link>
+    <Link legacyBehavior href={'javascript:void(0)'}  ><a  className={'link'}></a></Link>
 
 </div>
 
@@ -103,7 +103,7 @@ const MyComponent = ({
                                </p>
                                <h6>{reactHtmlParser(text)}</h6>
                            </div>
-                            <Link href={link ? link : ''}><a className={'read-btn'} >Read More</a></Link>
+                            <Link legacyBehavior href={link ? link : ''}><a className={'read-btn'} >Read More</a></Link>
                         </div> : ''
                 }
 

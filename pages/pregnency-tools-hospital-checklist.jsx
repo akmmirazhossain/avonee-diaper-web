@@ -350,10 +350,10 @@ You might have discussed your birth plan with your medical team, but having a fe
                                    {lists?.list && lists?.list.length > 0 &&
                                         lists?.list.map((element,index) => (
 
-                                        <li><Link smooth={true} onClick={()=>getInfo(index)} offset={-80} spy={true} activeClass="active" to={index+'ok'} duration={250} >{element?.title}</Link></li>
+                                        <li><Link legacyBehavior smooth={true} onClick={()=>getInfo(index)} offset={-80} spy={true} activeClass="active" to={index+'ok'} duration={250} >{element?.title}</Link></li>
 
                                         ))}
-                                    <li><Link smooth={true} onClick={()=>getInfo(3)} offset={-50} spy={true} activeClass="active" to={'faq'} duration={250} >Frequently Asked Questions</Link></li>
+                                    <li><Link legacyBehavior smooth={true} onClick={()=>getInfo(3)} offset={-50} spy={true} activeClass="active" to={'faq'} duration={250} >Frequently Asked Questions</Link></li>
 
                                 </ul>
                             </div>

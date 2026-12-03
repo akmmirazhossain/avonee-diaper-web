@@ -25,7 +25,7 @@ const MyComponent = ({
             <ModalVideo channel='youtube' isOpen={open} videoId={videoId} onClose={() => handelOpen(false, '')}/>
 
             <div className="box-image__single" onClick={() => handelOpen(true, `dPZvXVhPVSc`) }>
-                <Link href={link ? link : 'javascript:void(0)'}><a></a></Link>
+                <Link legacyBehavior href={link ? link : 'javascript:void(0)'}><a></a></Link>
                 <div className="box-image__single__image">
                     <Img src={image}/>
 

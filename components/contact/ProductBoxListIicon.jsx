@@ -70,7 +70,7 @@ const ProductBoxListIicon = ({data, info,map}) => {
                                         ?
                                         <div className="item">
                                             <p>ভিসিট করুন</p>
-                                            <p><Link href={map?.map_url ? map?.map_url : 'htpps://map.google.com'}><a target={'_blank'}>
+                                            <p><Link legacyBehavior href={map?.map_url ? map?.map_url : 'htpps://map.google.com'}><a target={'_blank'}>
                                                 {
                                                     ReactHtmlParser(getInfo?.location)
                                                 }
@@ -84,7 +84,7 @@ const ProductBoxListIicon = ({data, info,map}) => {
                                     getInfo?.phone ?
                                         <div className="item">
                                             <p>যোগাযোগ</p>
-                                            <p><Link href={`tel:${getInfo?.phone ? getInfo?.phone : ''}`}><a
+                                            <p><Link legacyBehavior href={`tel:${getInfo?.phone ? getInfo?.phone : ''}`}><a
                                                 target={'_blank'}>
                                                 {getInfo?.phone ? getInfo?.phone : ''}
                                             </a></Link></p>
@@ -97,7 +97,7 @@ const ProductBoxListIicon = ({data, info,map}) => {
                                     getInfo?.email ?
                                         <div className="item">
                                             <p>ই-মেইল</p>
-                                            <p><Link href={`mailto:${getInfo?.email ? getInfo?.email : ''}`}><a
+                                            <p><Link legacyBehavior href={`mailto:${getInfo?.email ? getInfo?.email : ''}`}><a
                                                 target={'_blank'}>
 
                                                 {getInfo?.email ? getInfo?.email : ''}

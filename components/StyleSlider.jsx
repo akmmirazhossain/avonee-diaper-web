@@ -136,7 +136,7 @@ const MyComponent = (data) => {
 
                                     <ul>
                                         {/*<li size={'all'}  className={'active'}><span>All</span></li>*/}
-                                        <Link href={'javascript:void(0)'}>
+                                        <Link legacyBehavior href={'javascript:void(0)'}>
                                             <a onClick={e => handleSize(e)} getCat={''}
                                                className={`${selectCat === 'all' || !selectCat ? 'active' : ''}`}>
                                                 <span>ALL</span></a>
@@ -146,7 +146,7 @@ const MyComponent = (data) => {
                                             sortedData?.map((e) => {
                                                 return (
                                                     // <li onClick={e => handleSize(e)} getCat={e?.slug} size={e?.slug}><span>{e?.name}</span></li>
-                                                    <Link href={`javascript:void(0)`}>
+                                                    <Link legacyBehavior href={`javascript:void(0)`}>
                                                         <a onClick={e => handleSize(e)} getCat={e?.slug}
                                                            className={`${selectCat === e?.slug ? 'active' : ''}`}><span>{e?.name}</span></a>
                                                     </Link>
@@ -257,7 +257,7 @@ const MyComponent = (data) => {
                                             return (
                                                 <SwiperSlide>
                                                     <div className="product-box ">
-                                                        <Link href="javascript:void(0)"><a></a></Link>
+                                                        <Link legacyBehavior href="javascript:void(0)"><a></a></Link>
                                                         <div className="image-wrapper">
                                                             <Img
                                                                 src={e?.image ? e?.image : 'images/products/product1.jpg'}/>
@@ -297,7 +297,7 @@ const MyComponent = (data) => {
                                 return (
                                     <div className="forTab col-md-3">
                                         <div className="product-box">
-                                            <Link href="javascript:void(0)"><a></a></Link>
+                                            <Link legacyBehavior href="javascript:void(0)"><a></a></Link>
                                             <div className="image-wrapper">
                                                 <Img src={e?.image ? e?.image : 'images/products/product1.jpg'}/>
                                             </div>

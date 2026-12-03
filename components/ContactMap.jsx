@@ -83,7 +83,7 @@ const ContactMap = ({padding,img,title}) => {
                 <Row>
                     <Col className={'pl-0 contact-map__right'} md={6}>
                             <div className="contact-map__image ">
-                                <Link href={'/'}><a></a></Link>
+                                <Link legacyBehavior href={'/'}><a></a></Link>
                                 <Img radius={'50px'} src={'/images/contact/map.jpg'}/>
                             </div>
 

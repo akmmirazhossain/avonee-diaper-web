@@ -10,7 +10,7 @@ const MyComponent = ({
     return (
         <StyledComponent className={'big-box'}>
             <div className="big-box__single">
-                <Link href={link ? link : 'parent-stories/a-moment-of-glee-dahlias-first-steps'}  ><a  className={'link'}></a></Link>
+                <Link legacyBehavior href={link ? link : 'parent-stories/a-moment-of-glee-dahlias-first-steps'}  ><a  className={'link'}></a></Link>
                 <Row>
                     <Col sm={6}>
                         <div className="reveal">
@@ -28,7 +28,7 @@ const MyComponent = ({
                                 <h6>{text}</h6>
                                 <p className={'desciption'}>{desc}</p>
                             </div>
-                            <Link href={link}>
+                            <Link legacyBehavior href={link}>
                                 <a className={'read-btn'}>Read More</a>
                             </Link>
                         </div>

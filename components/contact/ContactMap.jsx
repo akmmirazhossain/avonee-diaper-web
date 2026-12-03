@@ -307,7 +307,7 @@ const ContactMap = ({padding,img,title,map}) => {
                 <Row>
                     <Col className={'pl-0 contact-map__right'} md={6}>
                             <div className="contact-map__image ">
-                                <Link href={map?.map_url ? map?.map_url : 'https://map.goggle.com'}><a target={'_blank'}></a></Link>
+                                <Link legacyBehavior href={map?.map_url ? map?.map_url : 'https://map.goggle.com'}><a target={'_blank'}></a></Link>
                                 <Img src={'/images/contact/map.jpg'}/>
                             </div>
 

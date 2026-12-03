@@ -240,10 +240,10 @@ const MyComponent = (props) => {
 
 
                                 <ul className={'scroll-list'}>
-                                    <li ><Link smooth={true} offset={-120} spy={true} onClick={()=>getInfo(0)} activeClass="active"   duration={250}
+                                    <li ><Link legacyBehavior smooth={true} offset={-120} spy={true} onClick={()=>getInfo(0)} activeClass="active"   duration={250}
                                                to={'what'} >{vivid?.title}</Link></li>
-                                    <li><Link smooth={true} onClick={()=>getInfo(1)} offset={-50} spy={true} activeClass="active" to={'common'} duration={250} >{common?.title}</Link></li>
-                                    <li><Link smooth={true} onClick={()=>getInfo(2)} offset={-50} spy={true}  activeClass="active" to={'faq'} duration={250} >{faq?.title}</Link></li>
+                                    <li><Link legacyBehavior smooth={true} onClick={()=>getInfo(1)} offset={-50} spy={true} activeClass="active" to={'common'} duration={250} >{common?.title}</Link></li>
+                                    <li><Link legacyBehavior smooth={true} onClick={()=>getInfo(2)} offset={-50} spy={true}  activeClass="active" to={'faq'} duration={250} >{faq?.title}</Link></li>
 
                                 </ul>
                             </div>

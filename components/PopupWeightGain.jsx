@@ -490,7 +490,7 @@ const Popup = ({
 
                                         <div className="right_col__content">
                                             {/*<p className="note">*/}
-                                            {/*    For more information, check out the <Link href="https://website.com"><a target={'_blank'}>Sohay's website</a></Link>.*/}
+                                            {/*    For more information, check out the <Link legacyBehavior href="https://website.com"><a target={'_blank'}>Sohay's website</a></Link>.*/}
                                             {/*</p>*/}
                                             <div className={'flex'}>
                                                 <div className="content">
