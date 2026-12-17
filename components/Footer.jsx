@@ -94,7 +94,10 @@ const MyComponent = (props) => {
                   <p className="text">আমাদের সম্পর্কে আরও জানুন</p>
                   <ul className="social">
                     <li>
-                      <Link legacyBehavior href={"https://www.facebook.com/AvoneeBangladesh"}>
+                      <Link
+                        legacyBehavior
+                        href={"https://www.facebook.com/AvoneeBangladesh"}
+                      >
                         <a target={"_blank"}>
                           <svg
                             xmlns="http://www.w3.org/2000/svg"
@@ -131,6 +134,7 @@ const MyComponent = (props) => {
                     </li>
                     <li>
                       <Link
+                        legacyBehavior
                         href={"https://www.instagram.com/avoneebangladesh/"}
                       >
                         <a target={"_blank"}>
@@ -195,6 +199,7 @@ const MyComponent = (props) => {
                     </li>
                     <li>
                       <Link
+                        legacyBehavior
                         href={"https://www.linkedin.com/company/avonee-pants/"}
                       >
                         <a target={"_blank"}>
@@ -249,7 +254,10 @@ const MyComponent = (props) => {
                     </li>
 
                     <li>
-                      <Link legacyBehavior href={"https://www.youtube.com/@avoneepants"}>
+                      <Link
+                        legacyBehavior
+                        href={"https://www.youtube.com/@avoneepants"}
+                      >
                         <a target={"_blank"}>
                           <svg
                             xmlns="http://www.w3.org/2000/svg"
@@ -301,12 +309,18 @@ const MyComponent = (props) => {
                     </Link>
                   </p>
                   <p className="email">
-                    <Link legacyBehavior href={"mailto:avoneepantdiaper@gmail.com"}>
+                    <Link
+                      legacyBehavior
+                      href={"mailto:avoneepantdiaper@gmail.com"}
+                    >
                       <a>avoneepantdiaper@gmail.com</a>
                     </Link>
                   </p>
                   <p>
-                    <Link legacyBehavior href={"https://goo.gl/maps/3v5AB9Yw5Sh4Ns8J8"}>
+                    <Link
+                      legacyBehavior
+                      href={"https://goo.gl/maps/3v5AB9Yw5Sh4Ns8J8"}
+                    >
                       <a target={"_blank"}>
                         ইউনিমেক্স ইন্ডাস্ট্রিজ লিমিটেড, <br />
                         ভবানীপুর, গাজীপুর সদর, <br />
@@ -353,7 +367,10 @@ const MyComponent = (props) => {
                   <p>প্রেগ্নেন্সি টুলস্‌</p>
                   <ul>
                     <li>
-                      <Link legacyBehavior href={"/pregnency-tools-child-birth"}>
+                      <Link
+                        legacyBehavior
+                        href={"/pregnency-tools-child-birth"}
+                      >
                         <a>প্রসব শিক্ষা বিষয়ক ক্লাস</a>
                       </Link>
                     </li>
@@ -401,12 +418,18 @@ const MyComponent = (props) => {
                       </Link>
                     </li>
                     <li>
-                      <Link legacyBehavior href={"/parenting-tools-sleep-traning"}>
+                      <Link
+                        legacyBehavior
+                        href={"/parenting-tools-sleep-traning"}
+                      >
                         <a>শিশুর ঘুম নিয়মিতকরন</a>
                       </Link>
                     </li>
                     <li>
-                      <Link legacyBehavior href={"/parenting-tools-babies-under-spectrum"}>
+                      <Link
+                        legacyBehavior
+                        href={"/parenting-tools-babies-under-spectrum"}
+                      >
                         <a>স্পেকট্রামের অন্তর্ভুক্ত শিশুদের যত্ন</a>
                       </Link>
                     </li>
